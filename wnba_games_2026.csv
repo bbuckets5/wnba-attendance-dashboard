@@ -1,0 +1,355 @@
+game_id,game_date,day_of_week,is_weekend,month,season_type,home_team,away_team,home_score,away_score,home_win,point_margin,attendance,venue
+401856890,2026-05-08,Friday,True,May,Regular Season,NY,CON,106,75,True,31,17615,Barclays Center
+401856891,2026-05-08,Friday,True,May,Regular Season,TOR,WSH,65,68,False,3,8210,Coca-Cola Coliseum
+401856892,2026-05-08,Friday,True,May,Regular Season,SEA,GS,80,91,False,11,14200,Climate Pledge Arena
+401856893,2026-05-09,Saturday,True,May,Regular Season,IND,DAL,104,107,False,3,17274,Gainbridge Fieldhouse
+401856894,2026-05-09,Saturday,True,May,Regular Season,LV,PHX,66,99,False,33,16511,T-Mobile Arena
+401856899,2026-05-09,Saturday,True,May,Regular Season,MIN,ATL,90,91,False,1,10821,Target Center
+401856895,2026-05-09,Saturday,True,May,Regular Season,POR,CHI,83,98,False,15,19335,Moda Center
+401856898,2026-05-10,Sunday,True,May,Regular Season,LA,LV,78,105,False,27,12266,crypto.com Arena
+401856900,2026-05-10,Sunday,True,May,Regular Season,GS,PHX,95,79,True,16,18064,Chase Center
+401856896,2026-05-10,Sunday,True,May,Regular Season,CON,SEA,82,89,False,7,7374,Mohegan Sun Arena
+401856897,2026-05-10,Sunday,True,May,Regular Season,WSH,NY,93,98,False,5,4200,CareFirst Arena
+401856901,2026-05-12,Tuesday,False,May,Regular Season,DAL,ATL,72,77,False,5,6251,College Park Center
+401856902,2026-05-12,Tuesday,False,May,Regular Season,PHX,MIN,84,88,False,4,10826,Mortgage Matchup Center
+401856903,2026-05-12,Tuesday,False,May,Regular Season,POR,NY,98,96,True,2,12386,Moda Center
+401856904,2026-05-13,Wednesday,False,May,Regular Season,TOR,SEA,86,73,True,13,8142,Coca-Cola Coliseum
+401856905,2026-05-13,Wednesday,False,May,Regular Season,CON,LV,69,98,False,29,5452,Mohegan Sun Arena
+401856906,2026-05-13,Wednesday,False,May,Regular Season,GS,CHI,63,69,False,6,18064,Chase Center
+401856907,2026-05-13,Wednesday,False,May,Regular Season,LA,IND,78,87,False,9,12605,crypto.com Arena
+401856908,2026-05-14,Thursday,False,May,Regular Season,DAL,MIN,86,90,False,4,5982,College Park Center
+401856909,2026-05-14,Thursday,False,May,Regular Season,POR,NY,82,100,False,18,13087,Moda Center
+401856913,2026-05-15,Friday,True,May,Regular Season,PHX,CHI,91,83,True,8,11094,Mortgage Matchup Center
+401856912,2026-05-15,Friday,True,May,Regular Season,LA,TOR,99,95,True,4,11861,crypto.com Arena
+401856910,2026-05-15,Friday,True,May,Regular Season,CON,LV,94,101,False,7,7265,Mohegan Sun Arena
+401856911,2026-05-15,Friday,True,May,Regular Season,IND,WSH,102,104,False,2,15673,Gainbridge Fieldhouse
+401856915,2026-05-17,Sunday,True,May,Regular Season,ATL,LV,84,85,False,1,17044,State Farm Arena
+401856916,2026-05-17,Sunday,True,May,Regular Season,IND,SEA,89,78,True,11,14505,Gainbridge Fieldhouse
+401856914,2026-05-17,Sunday,True,May,Regular Season,MIN,CHI,79,86,False,7,10001,Target Center
+401856917,2026-05-17,Sunday,True,May,Regular Season,LA,TOR,96,106,False,10,11648,crypto.com Arena
+401856918,2026-05-18,Monday,False,May,Regular Season,DAL,WSH,92,69,True,23,6251,College Park Center
+401856919,2026-05-18,Monday,False,May,Regular Season,POR,CON,83,82,True,1,12010,Moda Center
+401856920,2026-05-19,Tuesday,False,May,Regular Season,PHX,TOR,90,98,False,8,9337,Mortgage Matchup Center
+401856921,2026-05-20,Wednesday,False,May,Regular Season,IND,POR,90,73,True,17,14010,Gainbridge Fieldhouse
+401856922,2026-05-20,Wednesday,False,May,Regular Season,CHI,DAL,89,99,False,10,9025,Wintrust Arena
+401856923,2026-05-20,Wednesday,False,May,Regular Season,SEA,CON,78,80,False,2,9024,Climate Pledge Arena
+401856924,2026-05-21,Thursday,False,May,Regular Season,NY,GS,70,87,False,17,15862,Barclays Center
+401856925,2026-05-21,Thursday,False,May,Regular Season,MIN,TOR,100,72,True,28,8910,Target Center
+401856926,2026-05-21,Thursday,False,May,Regular Season,PHX,LA,88,97,False,9,10953,Mortgage Matchup Center
+401856928,2026-05-22,Friday,True,May,Regular Season,IND,GS,90,82,True,8,16742,Gainbridge Fieldhouse
+401856929,2026-05-22,Friday,True,May,Regular Season,SEA,CON,77,59,True,18,9741,Climate Pledge Arena
+401856927,2026-05-22,Friday,True,May,Regular Season,ATL,DAL,86,69,True,17,3626,Gateway Center
+401856931,2026-05-23,Saturday,True,May,Regular Season,TOR,POR,80,99,False,19,8210,Coca-Cola Coliseum
+401856932,2026-05-23,Saturday,True,May,Regular Season,LV,LA,95,101,False,6,10386,Michelob ULTRA Arena
+401856930,2026-05-23,Saturday,True,May,Regular Season,CHI,MIN,75,85,False,10,7030,Wintrust Arena
+401856933,2026-05-24,Sunday,True,May,Regular Season,ATL,PHX,82,80,True,2,3575,Gateway Center
+401856934,2026-05-24,Sunday,True,May,Regular Season,NY,DAL,76,91,False,15,17622,Barclays Center
+401856935,2026-05-24,Sunday,True,May,Regular Season,SEA,WSH,97,85,True,12,10559,Climate Pledge Arena
+401856936,2026-05-25,Monday,False,May,Regular Season,NY,POR,74,81,False,7,13881,Barclays Center
+401856937,2026-05-25,Monday,False,May,Regular Season,GS,CON,97,70,True,27,18064,Chase Center
+401856941,2026-05-27,Wednesday,False,May,Regular Season,POR,CON,71,61,True,10,11945,Moda Center
+401856940,2026-05-27,Wednesday,False,May,Regular Season,MIN,ATL,96,81,True,15,9912,Target Center
+401856942,2026-05-27,Wednesday,False,May,Regular Season,SEA,WSH,64,78,False,14,9202,Climate Pledge Arena
+401856938,2026-05-27,Wednesday,False,May,Regular Season,NY,PHX,84,74,True,10,14995,Barclays Center
+401856939,2026-05-27,Wednesday,False,May,Regular Season,CHI,TOR,104,111,False,7,6209,Wintrust Arena
+401856943,2026-05-28,Thursday,False,May,Regular Season,DAL,LV,95,87,True,8,6251,College Park Center
+401856944,2026-05-28,Thursday,False,May,Regular Season,GS,IND,90,88,True,2,18064,Chase Center
+401856945,2026-05-29,Friday,True,May,Regular Season,NY,PHX,75,68,True,7,17579,Barclays Center
+401856946,2026-05-29,Friday,True,May,Regular Season,WSH,LA,87,92,False,5,4200,CareFirst Arena
+401856947,2026-05-29,Friday,True,May,Regular Season,CHI,MIN,58,79,False,21,7004,Wintrust Arena
+401856948,2026-05-29,Friday,True,May,Regular Season,POR,ATL,66,86,False,20,13602,Moda Center
+401856949,2026-05-30,Saturday,True,May,Regular Season,TOR,SEA,93,72,True,21,8210,Coca-Cola Coliseum
+401856950,2026-05-30,Saturday,True,May,Regular Season,CON,LA,84,81,True,3,10478,PeoplesBank Arena
+401856951,2026-05-30,Saturday,True,May,Regular Season,POR,IND,100,84,True,16,19347,Moda Center
+401856952,2026-05-31,Sunday,True,May,Regular Season,GS,LV,81,91,False,10,18064,Chase Center
+401856954,2026-06-01,Monday,False,June,Regular Season,PHX,MIN,77,111,False,34,9234,Mortgage Matchup Center
+401856953,2026-06-01,Monday,False,June,Regular Season,DAL,SEA,79,56,True,23,6251,College Park Center
+401856955,2026-06-02,Tuesday,False,June,Regular Season,ATL,CON,91,75,True,16,3575,Gateway Center
+401856956,2026-06-02,Tuesday,False,June,Regular Season,WSH,CHI,90,72,True,18,4200,CareFirst Arena
+401856957,2026-06-02,Tuesday,False,June,Regular Season,GS,POR,95,77,True,18,18064,Chase Center
+401856958,2026-06-02,Tuesday,False,June,Regular Season,LA,LV,69,79,False,10,11178,crypto.com Arena
+401856959,2026-06-03,Wednesday,False,June,Regular Season,NY,TOR,97,82,True,15,14574,Barclays Center
+401856960,2026-06-03,Wednesday,False,June,Regular Season,SEA,PHX,68,72,False,4,9109,Climate Pledge Arena
+401856961,2026-06-04,Thursday,False,June,Regular Season,IND,ATL,83,71,True,12,17002,Gainbridge Fieldhouse
+401856962,2026-06-04,Thursday,False,June,Regular Season,MIN,GS,87,84,True,3,9105,Target Center
+401856965,2026-06-05,Friday,True,June,Regular Season,POR,PHX,72,78,False,6,12046,Moda Center
+401856963,2026-06-05,Friday,True,June,Regular Season,CHI,CON,85,80,True,5,6594,Wintrust Arena
+401856964,2026-06-05,Friday,True,June,Regular Season,LA,DAL,96,104,False,8,12828,crypto.com Arena
+401856966,2026-06-06,Saturday,True,June,Regular Season,MIN,SEA,88,68,True,20,10801,Target Center
+401856967,2026-06-06,Saturday,True,June,Regular Season,LV,GS,84,79,True,5,10467,Michelob ULTRA Arena
+401856968,2026-06-06,Saturday,True,June,Regular Season,ATL,WSH,109,77,True,32,3609,Gateway Center
+401856969,2026-06-06,Saturday,True,June,Regular Season,NY,IND,83,75,True,8,16306,Barclays Center
+401856971,2026-06-07,Sunday,True,June,Regular Season,LA,POR,89,72,True,17,11227,crypto.com Arena
+401856970,2026-06-07,Sunday,True,June,Regular Season,TOR,CHI,85,68,True,17,8210,Coca-Cola Coliseum
+401856973,2026-06-08,Monday,False,June,Regular Season,WSH,IND,76,78,False,2,4200,CareFirst Arena
+401856974,2026-06-08,Monday,False,June,Regular Season,LV,SEA,101,91,True,10,10261,Michelob ULTRA Arena
+401856972,2026-06-08,Monday,False,June,Regular Season,CON,NY,80,89,False,9,0,Mohegan Sun Arena
+401856976,2026-06-09,Tuesday,False,June,Regular Season,MIN,DAL,100,76,True,24,10907,Target Center
+401856977,2026-06-09,Tuesday,False,June,Regular Season,GS,PHX,87,81,True,6,18064,Chase Center
+401856975,2026-06-09,Tuesday,False,June,Regular Season,CHI,ATL,75,82,False,7,6921,Wintrust Arena
+401856978,2026-06-10,Wednesday,False,June,Regular Season,TOR,CON,106,102,True,4,8210,Coca-Cola Coliseum
+401856979,2026-06-10,Wednesday,False,June,Regular Season,SEA,LA,83,88,False,5,9309,Climate Pledge Arena
+401856980,2026-06-11,Thursday,False,June,Regular Season,IND,CHI,114,106,True,8,15578,Gainbridge Fieldhouse
+401856981,2026-06-11,Thursday,False,June,Regular Season,ATL,NY,90,104,False,14,3600,Gateway Center
+401856982,2026-06-11,Thursday,False,June,Regular Season,DAL,PHX,85,70,True,15,6251,College Park Center
+401856983,2026-06-11,Thursday,False,June,Regular Season,POR,LV,89,105,False,16,13178,Moda Center
+401856984,2026-06-12,Friday,True,June,Regular Season,WSH,TOR,86,85,True,1,4200,CareFirst Arena
+401856985,2026-06-12,Friday,True,June,Regular Season,SEA,GS,72,76,False,4,10648,Climate Pledge Arena
+401856989,2026-06-13,Saturday,True,June,Regular Season,PHX,LA,102,111,False,9,9234,Mortgage Matchup Center
+401856988,2026-06-13,Saturday,True,June,Regular Season,POR,DAL,84,83,True,1,14612,Moda Center
+401856987,2026-06-13,Saturday,True,June,Regular Season,LV,MIN,100,97,True,3,10330,Michelob ULTRA Arena
+401856986,2026-06-13,Saturday,True,June,Regular Season,CON,IND,75,85,False,10,8910,Mohegan Sun Arena
+401856990,2026-06-14,Sunday,True,June,Regular Season,NY,WSH,86,64,True,22,17581,Barclays Center
+401856991,2026-06-14,Sunday,True,June,Regular Season,TOR,ATL,77,102,False,25,8210,Coca-Cola Coliseum
+401856992,2026-06-15,Monday,False,June,Regular Season,DAL,LV,96,66,True,30,6251,College Park Center
+401856993,2026-06-15,Monday,False,June,Regular Season,MIN,POR,107,74,True,33,10812,Target Center
+401856994,2026-06-15,Monday,False,June,Regular Season,GS,LA,78,58,True,20,18064,Chase Center
+401856995,2026-06-16,Tuesday,False,June,Regular Season,IND,TOR,113,91,True,22,15017,Gainbridge Fieldhouse
+401857001,2026-06-17,Wednesday,False,June,Regular Season,POR,SEA,94,89,True,5,13084,Moda Center
+401857000,2026-06-17,Wednesday,False,June,Regular Season,PHX,LV,76,86,False,10,9234,Mortgage Matchup Center
+401856999,2026-06-17,Wednesday,False,June,Regular Season,LA,MIN,83,99,False,16,11481,crypto.com Arena
+401856997,2026-06-17,Wednesday,False,June,Regular Season,CHI,NY,95,96,False,1,7225,Wintrust Arena
+401856996,2026-06-17,Wednesday,False,June,Regular Season,CON,WSH,81,88,False,7,6943,Mohegan Sun Arena
+401856998,2026-06-17,Wednesday,False,June,Regular Season,GS,DAL,91,80,True,11,18064,Chase Center
+401857002,2026-06-18,Thursday,False,June,Regular Season,IND,ATL,101,108,False,7,17274,Gainbridge Fieldhouse
+401857003,2026-06-19,Friday,True,June,Regular Season,CON,TOR,97,101,False,4,7078,Mohegan Sun Arena
+401857004,2026-06-19,Friday,True,June,Regular Season,NY,WSH,83,86,False,3,16539,Barclays Center
+401857005,2026-06-19,Friday,True,June,Regular Season,GS,MIN,75,81,False,6,18064,Chase Center
+401857008,2026-06-20,Saturday,True,June,Regular Season,DAL,CHI,93,92,True,1,6251,College Park Center
+401857006,2026-06-20,Saturday,True,June,Regular Season,ATL,IND,113,96,True,17,17044,State Farm Arena
+401857007,2026-06-20,Saturday,True,June,Regular Season,PHX,SEA,93,73,True,20,9662,Mortgage Matchup Center
+401857009,2026-06-21,Sunday,True,June,Regular Season,LV,GS,92,73,True,19,10350,Michelob ULTRA Arena
+401857010,2026-06-21,Sunday,True,June,Regular Season,MIN,WSH,79,84,False,5,11610,Target Center
+401857011,2026-06-21,Sunday,True,June,Regular Season,LA,NY,98,97,True,1,18043,crypto.com Arena
+401857012,2026-06-22,Monday,False,June,Regular Season,CON,CHI,92,63,True,29,7036,Mohegan Sun Arena
+401857013,2026-06-22,Monday,False,June,Regular Season,ATL,TOR,94,87,True,7,9685,State Farm Arena
+401857014,2026-06-22,Monday,False,June,Regular Season,IND,PHX,86,77,True,9,15198,Gainbridge Fieldhouse
+401857015,2026-06-22,Monday,False,June,Regular Season,SEA,DAL,110,112,False,2,14200,Climate Pledge Arena
+401857016,2026-06-23,Tuesday,False,June,Regular Season,LV,NY,76,87,False,11,10274,Michelob ULTRA Arena
+401857020,2026-06-24,Wednesday,False,June,Regular Season,GS,ATL,77,66,True,11,0,Chase Center
+401857019,2026-06-24,Wednesday,False,June,Regular Season,CHI,POR,101,78,True,23,7468,Wintrust Arena
+401857018,2026-06-24,Wednesday,False,June,Regular Season,WSH,MIN,76,78,False,2,4200,CareFirst Arena
+401857017,2026-06-24,Wednesday,False,June,Regular Season,IND,PHX,109,111,False,2,16128,Gainbridge Fieldhouse
+401857021,2026-06-25,Thursday,False,June,Regular Season,TOR,LA,125,97,True,28,8210,Coca-Cola Coliseum
+401857022,2026-06-25,Thursday,False,June,Regular Season,LV,DAL,99,84,True,15,10295,Michelob ULTRA Arena
+401857023,2026-06-25,Thursday,False,June,Regular Season,SEA,NY,99,88,True,11,11968,Climate Pledge Arena
+401857024,2026-06-26,Friday,True,June,Regular Season,CON,WSH,68,57,True,11,7789,Mohegan Sun Arena
+401857025,2026-06-26,Friday,True,June,Regular Season,CHI,POR,124,94,True,30,7228,Wintrust Arena
+401857026,2026-06-26,Friday,True,June,Regular Season,GS,ATL,78,75,True,3,18064,Chase Center
+401857028,2026-06-27,Saturday,True,June,Regular Season,IND,LA,111,87,True,24,16018,Gainbridge Fieldhouse
+401857029,2026-06-27,Saturday,True,June,Regular Season,SEA,ATL,105,90,True,15,13643,Climate Pledge Arena
+401857027,2026-06-27,Saturday,True,June,Regular Season,TOR,PHX,80,89,False,9,15687,Scotiabank Arena
+401857030,2026-06-28,Sunday,True,June,Regular Season,DAL,MIN,77,85,False,8,6251,College Park Center
+401857031,2026-06-28,Sunday,True,June,Regular Season,WSH,POR,124,123,True,1,4200,CareFirst Arena
+401857032,2026-06-28,Sunday,True,June,Regular Season,CHI,LV,99,107,False,8,11476,United Center
+401857033,2026-06-28,Sunday,True,June,Regular Season,GS,NY,76,67,True,9,18064,Chase Center
+401857321,2026-06-30,Tuesday,False,June,Regular Season,NY,LV,93,85,True,8,15112,Barclays Center
+401857034,2026-07-02,Thursday,False,July,Regular Season,WSH,ATL,81,76,True,5,4200,CareFirst Arena
+401857035,2026-07-02,Thursday,False,July,Regular Season,CON,DAL,83,86,False,3,14578,PeoplesBank Arena
+401857036,2026-07-02,Thursday,False,July,Regular Season,PHX,SEA,90,67,True,23,10055,Mortgage Matchup Center
+401857038,2026-07-03,Friday,True,July,Regular Season,LV,CHI,98,90,True,8,15837,T-Mobile Arena
+401857037,2026-07-03,Friday,True,July,Regular Season,NY,MIN,99,86,True,13,15345,Barclays Center
+401857040,2026-07-04,Saturday,True,July,Regular Season,SEA,POR,72,77,False,5,10251,Climate Pledge Arena
+401857039,2026-07-04,Saturday,True,July,Regular Season,ATL,GS,83,88,False,5,3596,Gateway Center
+401857041,2026-07-05,Sunday,True,July,Regular Season,TOR,DAL,76,89,False,13,8210,Coca-Cola Coliseum
+401857042,2026-07-05,Sunday,True,July,Regular Season,LV,IND,68,84,False,16,17796,T-Mobile Arena
+401857043,2026-07-06,Monday,False,July,Regular Season,WSH,GS,49,62,False,13,4200,CareFirst Arena
+401857044,2026-07-06,Monday,False,July,Regular Season,MIN,CON,89,90,False,1,10810,Target Center
+401857045,2026-07-06,Monday,False,July,Regular Season,LA,SEA,64,82,False,18,12160,crypto.com Arena
+401857046,2026-07-07,Tuesday,False,July,Regular Season,NY,DAL,77,88,False,11,17532,Barclays Center
+401857047,2026-07-07,Tuesday,False,July,Regular Season,PHX,CHI,66,77,False,11,9586,Mortgage Matchup Center
+401857050,2026-07-08,Wednesday,False,July,Regular Season,LA,IND,106,92,True,14,12939,crypto.com Arena
+401857049,2026-07-08,Wednesday,False,July,Regular Season,CON,MIN,80,86,False,6,8187,Mohegan Sun Arena
+401857048,2026-07-08,Wednesday,False,July,Regular Season,TOR,GS,75,83,False,8,8210,Coca-Cola Coliseum
+401857051,2026-07-09,Thursday,False,July,Regular Season,ATL,SEA,89,78,True,11,3617,Gateway Center
+401857052,2026-07-09,Thursday,False,July,Regular Season,PHX,IND,89,92,False,3,17071,Mortgage Matchup Center
+401857053,2026-07-09,Thursday,False,July,Regular Season,POR,LV,80,88,False,8,0,Moda Center
+401857054,2026-07-10,Friday,True,July,Regular Season,CON,GS,64,79,False,15,8546,Mohegan Sun Arena
+401857055,2026-07-10,Friday,True,July,Regular Season,TOR,DAL,95,108,False,13,20996,Bell Centre
+401857056,2026-07-10,Friday,True,July,Regular Season,LA,CHI,102,87,True,15,11827,crypto.com Arena
+401857059,2026-07-11,Saturday,True,July,Regular Season,ATL,POR,92,102,False,10,3577,Gateway Center
+401857058,2026-07-11,Saturday,True,July,Regular Season,LV,PHX,106,58,True,48,10321,Michelob ULTRA Arena
+401857057,2026-07-11,Saturday,True,July,Regular Season,MIN,NY,90,85,True,5,12405,Target Center
+401857061,2026-07-12,Sunday,True,July,Regular Season,WSH,SEA,84,79,True,5,4200,CareFirst Arena
+401857062,2026-07-12,Sunday,True,July,Regular Season,DAL,CHI,96,91,True,5,13236,American Airlines Center
+401857060,2026-07-12,Sunday,True,July,Regular Season,TOR,NY,93,91,True,2,12724,Bell Centre
+401857063,2026-07-12,Sunday,True,July,Regular Season,LV,IND,75,109,False,34,10513,Michelob ULTRA Arena
+401857065,2026-07-13,Monday,False,July,Regular Season,MIN,PHX,104,100,True,4,10221,Target Center
+401857064,2026-07-13,Monday,False,July,Regular Season,ATL,LA,101,92,True,9,3592,Gateway Center
+401857066,2026-07-14,Tuesday,False,July,Regular Season,CON,POR,90,87,True,3,8917,Mohegan Sun Arena
+401857067,2026-07-14,Tuesday,False,July,Regular Season,TOR,WSH,62,79,False,17,8210,Coca-Cola Coliseum
+401857068,2026-07-15,Wednesday,False,July,Regular Season,CHI,SEA,95,90,True,5,9025,Wintrust Arena
+401857069,2026-07-15,Wednesday,False,July,Regular Season,MIN,LA,96,87,True,9,16410,Target Center
+401857070,2026-07-15,Wednesday,False,July,Regular Season,IND,GS,75,88,False,13,17014,Gainbridge Fieldhouse
+401857071,2026-07-16,Thursday,False,July,Regular Season,WSH,POR,56,75,False,19,4200,CareFirst Arena
+401857073,2026-07-17,Friday,True,July,Regular Season,IND,SEA,110,107,True,3,17274,Gainbridge Fieldhouse
+401857074,2026-07-17,Friday,True,July,Regular Season,TOR,ATL,92,111,False,19,8210,Coca-Cola Coliseum
+401857075,2026-07-17,Friday,True,July,Regular Season,CHI,LA,96,82,True,14,8123,Wintrust Arena
+401857076,2026-07-17,Friday,True,July,Regular Season,PHX,CON,83,96,False,13,10321,Mortgage Matchup Center
+401857079,2026-07-18,Saturday,True,July,Regular Season,GS,WSH,74,69,True,5,18064,Chase Center
+401857077,2026-07-18,Saturday,True,July,Regular Season,IND,NY,108,88,True,20,17274,Gainbridge Fieldhouse
+401857078,2026-07-18,Saturday,True,July,Regular Season,MIN,POR,101,93,True,8,12101,Target Center
+401857080,2026-07-19,Sunday,True,July,Regular Season,DAL,LA,90,82,True,8,6251,College Park Center
+401857081,2026-07-19,Sunday,True,July,Regular Season,ATL,CHI,93,91,True,2,3575,Gateway Center
+401857082,2026-07-19,Sunday,True,July,Regular Season,PHX,CON,72,63,True,9,13481,Mortgage Matchup Center
+401857083,2026-07-20,Monday,False,July,Regular Season,TOR,LV,83,109,False,26,8210,Coca-Cola Coliseum
+401892393,2026-07-20,Monday,False,July,Regular Season,DAL,NY,98,99,False,1,6251,College Park Center
+401857084,2026-07-20,Monday,False,July,Regular Season,GS,WSH,82,90,False,8,18064,Chase Center
+401857085,2026-07-20,Monday,False,July,Regular Season,SEA,MIN,102,105,False,3,12500,Climate Pledge Arena
+401857090,2026-07-22,Wednesday,False,July,Regular Season,IND,CON,123,88,True,35,17274,Gainbridge Fieldhouse
+401857091,2026-07-22,Wednesday,False,July,Regular Season,POR,DAL,97,101,False,4,17206,Moda Center
+401857089,2026-07-22,Wednesday,False,July,Regular Season,WSH,LV,100,99,True,1,4200,CareFirst Arena
+401857086,2026-07-22,Wednesday,False,July,Regular Season,LA,PHX,82,86,False,4,16900,crypto.com Arena
+401857087,2026-07-22,Wednesday,False,July,Regular Season,SEA,MIN,76,86,False,10,13106,Climate Pledge Arena
+401857088,2026-07-22,Wednesday,False,July,Regular Season,NY,CHI,95,94,True,1,16783,Barclays Center
+401857092,2026-07-28,Tuesday,False,July,Regular Season,WSH,CON,92,84,True,8,4200,CareFirst Arena
+401857093,2026-07-28,Tuesday,False,July,Regular Season,MIN,TOR,100,93,True,7,12121,Target Center
+401857094,2026-07-28,Tuesday,False,July,Regular Season,SEA,IND,95,105,False,10,18343,Climate Pledge Arena
+401857095,2026-07-28,Tuesday,False,July,Regular Season,LV,POR,98,83,True,15,10240,Michelob ULTRA Arena
+401857096,2026-07-28,Tuesday,False,July,Regular Season,LA,NY,109,113,False,4,15499,crypto.com Arena
+401857098,2026-07-29,Wednesday,False,July,Regular Season,PHX,GS,91,89,True,2,10152,Mortgage Matchup Center
+401857097,2026-07-29,Wednesday,False,July,Regular Season,DAL,ATL,81,82,False,1,6251,College Park Center
+401857099,2026-07-30,Thursday,False,July,Regular Season,TOR,MIN,72,104,False,32,18145,Scotiabank Arena
+401857100,2026-07-30,Thursday,False,July,Regular Season,CHI,CON,94,88,True,6,7297,Wintrust Arena
+401857101,2026-07-30,Thursday,False,July,Regular Season,LV,NY,104,99,True,5,10500,Michelob ULTRA Arena
+401857102,2026-07-31,Friday,True,July,Regular Season,ATL,SEA,98,89,True,9,3610,Gateway Center
+401857103,2026-07-31,Friday,True,July,Regular Season,WSH,DAL,81,75,True,6,4200,CareFirst Arena
+401857104,2026-07-31,Friday,True,July,Regular Season,POR,IND,98,112,False,14,19959,Moda Center
+401857106,2026-08-01,Saturday,True,August,Regular Season,PHX,NY,92,94,False,2,10097,Mortgage Matchup Center
+401857105,2026-08-01,Saturday,True,August,Regular Season,CHI,LV,84,83,True,1,9025,Wintrust Arena
+401857110,2026-08-02,Sunday,True,August,Regular Season,GS,TOR,96,79,True,17,18064,Chase Center
+401857109,2026-08-02,Sunday,True,August,Regular Season,DAL,CON,83,63,True,20,6251,College Park Center
+401857108,2026-08-02,Sunday,True,August,Regular Season,POR,LA,101,106,False,5,13638,Moda Center
+401857107,2026-08-02,Sunday,True,August,Regular Season,MIN,IND,108,100,True,8,16505,Target Center
+401857111,2026-08-03,Monday,False,August,Regular Season,ATL,LV,87,109,False,22,17044,State Farm Arena
+401857112,2026-08-03,Monday,False,August,Regular Season,NY,SEA,95,83,True,12,15312,Barclays Center
+401857113,2026-08-03,Monday,False,August,Regular Season,CHI,PHX,101,106,False,5,7011,Wintrust Arena
+401857114,2026-08-04,Tuesday,False,August,Regular Season,GS,TOR,92,81,True,11,18064,Chase Center
+401857117,2026-08-05,Wednesday,False,August,Regular Season,WSH,DAL,96,92,True,4,4200,CareFirst Arena
+401857118,2026-08-05,Wednesday,False,August,Regular Season,CHI,LA,95,88,True,7,7129,Wintrust Arena
+401857115,2026-08-05,Wednesday,False,August,Regular Season,ATL,PHX,96,82,True,14,3575,Gateway Center
+401857116,2026-08-05,Wednesday,False,August,Regular Season,NY,SEA,92,86,True,6,16971,Barclays Center
+401857119,2026-08-06,Thursday,False,August,Regular Season,IND,LV,84,86,False,2,17274,Gainbridge Fieldhouse
+401857120,2026-08-06,Thursday,False,August,Regular Season,MIN,LA,82,89,False,7,12824,Target Center
+401857121,2026-08-06,Thursday,False,August,Regular Season,POR,TOR,97,83,True,14,12379,Moda Center
+401857122,2026-08-07,Friday,True,August,Regular Season,CON,PHX,75,72,True,3,8910,Mohegan Sun Arena
+401857123,2026-08-07,Friday,True,August,Regular Season,WSH,ATL,79,74,True,5,4200,CareFirst Arena
+401857124,2026-08-07,Friday,True,August,Regular Season,DAL,GS,76,94,False,18,16444,American Airlines Center
+401857127,2026-08-08,Saturday,True,August,Regular Season,POR,SEA,100,93,True,7,15294,Moda Center
+401857125,2026-08-08,Saturday,True,August,Regular Season,MIN,LV,98,87,True,11,14101,Target Center
+401857126,2026-08-08,Saturday,True,August,Regular Season,CHI,IND,86,90,False,4,16065,United Center
+401857131,2026-08-09,Sunday,True,August,Regular Season,LA,GS,78,84,False,6,15739,crypto.com Arena
+401857130,2026-08-09,Sunday,True,August,Regular Season,MIN,DAL,103,90,True,13,14421,Target Center
+401857128,2026-08-09,Sunday,True,August,Regular Season,NY,LV,111,71,True,40,17082,Barclays Center
+401857129,2026-08-09,Sunday,True,August,Regular Season,WSH,PHX,95,75,True,20,4200,CareFirst Arena
+401857132,2026-08-10,Monday,False,August,Regular Season,ATL,TOR,107,95,True,12,3575,Gateway Center
+401857133,2026-08-10,Monday,False,August,Regular Season,SEA,CHI,97,88,True,9,11655,Climate Pledge Arena
+401857134,2026-08-11,Tuesday,False,August,Regular Season,IND,NY,106,92,True,14,16507,Gainbridge Fieldhouse
+401857135,2026-08-11,Tuesday,False,August,Regular Season,LV,WSH,86,76,True,10,10224,Michelob ULTRA Arena
+401857136,2026-08-11,Tuesday,False,August,Regular Season,LA,PHX,87,94,False,7,6247,Galen Center
+401857139,2026-08-12,Wednesday,False,August,Regular Season,POR,MIN,81,85,False,4,13270,Moda Center
+401857137,2026-08-12,Wednesday,False,August,Regular Season,DAL,TOR,94,88,True,6,6251,College Park Center
+401857138,2026-08-12,Wednesday,False,August,Regular Season,GS,CHI,91,71,True,20,18064,Chase Center
+401857142,2026-08-13,Thursday,False,August,Regular Season,LV,WSH,83,76,True,7,10215,Michelob ULTRA Arena
+401857140,2026-08-13,Thursday,False,August,Regular Season,CON,ATL,69,104,False,35,8911,Mohegan Sun Arena
+401857141,2026-08-13,Thursday,False,August,Regular Season,NY,LA,85,81,True,4,16071,Barclays Center
+401857143,2026-08-14,Friday,True,August,Regular Season,IND,DAL,98,87,True,11,17274,Gainbridge Fieldhouse
+401857144,2026-08-14,Friday,True,August,Regular Season,SEA,POR,82,84,False,2,12596,Climate Pledge Arena
+401857147,2026-08-15,Saturday,True,August,Regular Season,LV,MIN,87,92,False,5,10415,Michelob ULTRA Arena
+401857145,2026-08-15,Saturday,True,August,Regular Season,CON,NY,75,82,False,7,8911,Mohegan Sun Arena
+401857146,2026-08-15,Saturday,True,August,Regular Season,WSH,LA,80,70,True,10,4200,CareFirst Arena
+401857150,2026-08-16,Sunday,True,August,Regular Season,ATL,IND,91,95,False,4,17044,State Farm Arena
+401857149,2026-08-16,Sunday,True,August,Regular Season,PHX,POR,85,88,False,3,16513,Mortgage Matchup Center
+401857148,2026-08-16,Sunday,True,August,Regular Season,SEA,CHI,80,82,False,2,12916,Climate Pledge Arena
+401857151,2026-08-17,Monday,False,August,Regular Season,GS,DAL,78,70,True,8,18064,Chase Center
+401857155,2026-08-18,Tuesday,False,August,Regular Season,LV,ATL,82,97,False,15,10219,Michelob ULTRA Arena
+401857153,2026-08-18,Tuesday,False,August,Regular Season,TOR,IND,95,101,False,6,19300,Scotiabank Arena
+401857152,2026-08-18,Tuesday,False,August,Regular Season,CON,LA,85,77,True,8,16378,TD Garden
+401857154,2026-08-18,Tuesday,False,August,Regular Season,CHI,NY,93,86,True,7,7099,Wintrust Arena
+401857156,2026-08-19,Wednesday,False,August,Regular Season,WSH,TOR,93,82,True,11,4200,CareFirst Arena
+401857157,2026-08-19,Wednesday,False,August,Regular Season,GS,MIN,66,77,False,11,18064,Chase Center
+401857158,2026-08-20,Thursday,False,August,Regular Season,DAL,IND,91,85,True,6,20297,American Airlines Center
+401857159,2026-08-20,Thursday,False,August,Regular Season,LV,CON,101,78,True,23,10207,Michelob ULTRA Arena
+401857160,2026-08-20,Thursday,False,August,Regular Season,LA,ATL,88,124,False,36,12223,crypto.com Arena
+401857161,2026-08-21,Friday,True,August,Regular Season,WSH,MIN,84,94,False,10,4200,CareFirst Arena
+401857162,2026-08-21,Friday,True,August,Regular Season,CHI,GS,73,70,True,3,8028,Wintrust Arena
+401857163,2026-08-21,Friday,True,August,Regular Season,TOR,POR,82,79,True,3,12414,Rogers Arena
+401857166,2026-08-22,Saturday,True,August,Regular Season,PHX,ATL,89,99,False,10,12431,Mortgage Matchup Center
+401857164,2026-08-22,Saturday,True,August,Regular Season,NY,IND,109,102,True,7,17581,Barclays Center
+401857165,2026-08-22,Saturday,True,August,Regular Season,LA,CON,77,68,True,9,10878,crypto.com Arena
+401857167,2026-08-23,Sunday,True,August,Regular Season,DAL,SEA,92,70,True,22,6251,College Park Center
+401857168,2026-08-23,Sunday,True,August,Regular Season,CHI,IND,90,113,False,23,9248,Wintrust Arena
+401857169,2026-08-23,Sunday,True,August,Regular Season,POR,WSH,100,105,False,5,14860,Moda Center
+401857170,2026-08-23,Sunday,True,August,Regular Season,TOR,LV,78,88,False,10,15877,Rogers Arena
+401857172,2026-08-24,Monday,False,August,Regular Season,LA,ATL,71,78,False,7,10442,crypto.com Arena
+401857171,2026-08-24,Monday,False,August,Regular Season,MIN,GS,66,80,False,14,16001,Target Center
+401857174,2026-08-25,Tuesday,False,August,Regular Season,DAL,POR,96,78,True,18,6251,College Park Center
+401857175,2026-08-25,Tuesday,False,August,Regular Season,PHX,WSH,84,94,False,10,10459,Mortgage Matchup Center
+401857173,2026-08-25,Tuesday,False,August,Regular Season,CON,CHI,87,81,True,6,8048,Mohegan Sun Arena
+401857176,2026-08-26,Wednesday,False,August,Regular Season,CON,GS,64,89,False,25,7739,Mohegan Sun Arena
+401857177,2026-08-26,Wednesday,False,August,Regular Season,SEA,TOR,90,78,True,12,11558,Climate Pledge Arena
+401857178,2026-08-27,Thursday,False,August,Regular Season,NY,GS,60,79,False,19,17579,Barclays Center
+401857179,2026-08-27,Thursday,False,August,Regular Season,PHX,WSH,73,80,False,7,9040,Mortgage Matchup Center
+401857183,2026-08-28,Friday,True,August,Regular Season,LA,WSH,88,82,True,6,12551,crypto.com Arena
+401857180,2026-08-28,Friday,True,August,Regular Season,ATL,POR,83,101,False,18,3575,Gateway Center
+401857181,2026-08-28,Friday,True,August,Regular Season,IND,CON,111,91,True,20,17274,Gainbridge Fieldhouse
+401857182,2026-08-28,Friday,True,August,Regular Season,LV,TOR,93,73,True,20,10523,Michelob ULTRA Arena
+401857185,2026-08-29,Saturday,True,August,Regular Season,PHX,TOR,101,69,True,32,11699,Mortgage Matchup Center
+401857184,2026-08-29,Saturday,True,August,Regular Season,NY,CHI,85,66,True,19,17107,Barclays Center
+401857186,2026-08-30,Sunday,True,August,Regular Season,ATL,MIN,89,81,True,8,3614,Gateway Center
+401857187,2026-08-30,Sunday,True,August,Regular Season,SEA,LA,74,90,False,16,14200,Climate Pledge Arena
+401857188,2026-08-30,Sunday,True,August,Regular Season,POR,GS,69,86,False,17,15146,Moda Center
+401857189,2026-08-30,Sunday,True,August,Regular Season,DAL,CON,97,71,True,26,6251,College Park Center
+401857193,2026-09-17,Thursday,False,September,Regular Season,POR,PHX,91,94,False,3,13641,Moda Center
+401857192,2026-09-17,Thursday,False,September,Regular Season,DAL,LA,97,77,True,20,6251,College Park Center
+401857194,2026-09-17,Thursday,False,September,Regular Season,SEA,LV,77,114,False,37,14200,Climate Pledge Arena
+401857190,2026-09-17,Thursday,False,September,Regular Season,ATL,CON,103,59,True,44,3575,Gateway Center
+401857191,2026-09-17,Thursday,False,September,Regular Season,CHI,WSH,80,110,False,30,8945,Wintrust Arena
+401857197,2026-09-18,Friday,True,September,Regular Season,GS,POR,82,66,True,16,18064,Chase Center
+401857196,2026-09-18,Friday,True,September,Regular Season,MIN,NY,81,93,False,12,15710,Target Center
+401857195,2026-09-18,Friday,True,September,Regular Season,TOR,IND,85,103,False,18,8210,Coca-Cola Coliseum
+401857198,2026-09-19,Saturday,True,September,Regular Season,DAL,PHX,87,82,True,5,6251,College Park Center
+401857199,2026-09-19,Saturday,True,September,Regular Season,ATL,CHI,106,81,True,25,17099,State Farm Arena
+401857200,2026-09-19,Saturday,True,September,Regular Season,GS,SEA,70,57,True,13,18064,Chase Center
+401857201,2026-09-20,Sunday,True,September,Regular Season,CON,MIN,89,101,False,12,8911,Mohegan Sun Arena
+401857202,2026-09-20,Sunday,True,September,Regular Season,TOR,NY,69,106,False,37,8210,Coca-Cola Coliseum
+401857203,2026-09-20,Sunday,True,September,Regular Season,IND,WSH,77,93,False,16,17274,Gainbridge Fieldhouse
+401857204,2026-09-20,Sunday,True,September,Regular Season,LA,POR,105,84,True,21,17703,crypto.com Arena
+401857205,2026-09-20,Sunday,True,September,Regular Season,LV,SEA,98,77,True,21,10263,Michelob ULTRA Arena
+401857207,2026-09-21,Monday,False,September,Regular Season,PHX,DAL,87,86,True,1,11941,Mortgage Matchup Center
+401857206,2026-09-21,Monday,False,September,Regular Season,NY,ATL,84,95,False,11,16458,Barclays Center
+401857208,2026-09-22,Tuesday,False,September,Regular Season,WSH,CON,79,69,True,10,4200,CareFirst Arena
+401857209,2026-09-22,Tuesday,False,September,Regular Season,IND,MIN,96,77,True,19,16521,Gainbridge Fieldhouse
+401857210,2026-09-22,Tuesday,False,September,Regular Season,CHI,TOR,97,85,True,12,8036,Wintrust Arena
+401857211,2026-09-22,Tuesday,False,September,Regular Season,LV,LA,89,79,True,10,10377,Michelob ULTRA Arena
+401857212,2026-09-22,Tuesday,False,September,Regular Season,POR,GS,90,82,True,8,14815,Moda Center
+401857213,2026-09-23,Wednesday,False,September,Regular Season,NY,ATL,65,83,False,18,17581,Barclays Center
+401857214,2026-09-23,Wednesday,False,September,Regular Season,SEA,DAL,91,103,False,12,14200,Climate Pledge Arena
+401857219,2026-09-24,Thursday,False,September,Regular Season,PHX,LV,82,100,False,18,12385,Mortgage Matchup Center
+401857218,2026-09-24,Thursday,False,September,Regular Season,LA,GS,75,76,False,1,15965,crypto.com Arena
+401857217,2026-09-24,Thursday,False,September,Regular Season,MIN,IND,86,66,True,20,15221,Target Center
+401857216,2026-09-24,Thursday,False,September,Regular Season,WSH,CHI,101,93,True,8,9798,Capital One Arena
+401857215,2026-09-24,Thursday,False,September,Regular Season,CON,TOR,95,81,True,14,8911,Mohegan Sun Arena
+401918014,2026-09-27,Sunday,True,September,Playoffs,MIN,NY,75,91,False,16,12339,Target Center
+401918015,2026-09-27,Sunday,True,September,Playoffs,LV,IND,102,85,True,17,10207,Michelob ULTRA Arena
+401918013,2026-09-27,Sunday,True,September,Playoffs,ATL,WSH,92,77,True,15,9766,State Farm Arena
+401918016,2026-09-27,Sunday,True,September,Playoffs,GS,DAL,104,80,True,24,18064,Chase Center
+401918018,2026-09-29,Tuesday,False,September,Playoffs,IND,LV,99,89,True,10,16298,Gainbridge Fieldhouse
+401918017,2026-09-29,Tuesday,False,September,Playoffs,NY,MIN,87,71,True,16,17593,Barclays Center
+401918019,2026-09-30,Wednesday,False,September,Playoffs,WSH,ATL,75,93,False,18,4200,CareFirst Arena
+401918020,2026-09-30,Wednesday,False,September,Playoffs,DAL,GS,108,100,True,8,6251,College Park Center
+401918022,2026-10-01,Thursday,False,October,Playoffs,LV,IND,94,83,True,11,10388,Michelob ULTRA Arena
+401918294,2026-10-02,Friday,True,October,Playoffs,GS,DAL,77,73,True,4,18064,Chase Center
+401918295,2026-10-04,Sunday,True,October,Playoffs,ATL,NY,92,82,True,10,9745,State Farm Arena
+401918296,2026-10-04,Sunday,True,October,Playoffs,GS,LV,71,60,True,11,18064,Chase Center
+401918297,2026-10-07,Wednesday,False,October,Playoffs,ATL,NY,101,98,True,3,9574,State Farm Arena
+401918298,2026-10-07,Wednesday,False,October,Playoffs,GS,LV,83,81,True,2,18064,Chase Center
+401918299,2026-10-09,Friday,True,October,Playoffs,NY,ATL,83,85,False,2,17991,Barclays Center
+401918300,2026-10-09,Friday,True,October,Playoffs,LV,GS,77,87,False,10,10218,Michelob ULTRA Arena
+401918305,2026-10-17,Saturday,True,October,Playoffs,GS,ATL,68,64,True,4,18064,Chase Center
+401918306,2026-10-19,Monday,False,October,Playoffs,GS,ATL,65,79,False,14,18064,Chase Center
+401918307,2026-10-21,Wednesday,False,October,Playoffs,ATL,GS,97,71,True,26,17099,State Farm Arena
+401918308,2026-10-24,Saturday,True,October,Playoffs,ATL,GS,62,67,False,5,17099,State Farm Arena
+401918309,2026-10-26,Monday,False,October,Playoffs,GS,ATL,64,55,True,9,18064,Chase Center
+401918310,2026-10-29,Thursday,False,October,Playoffs,ATL,GS,80,69,True,11,17099,State Farm Arena
+401918311,2026-10-31,Saturday,True,October,Playoffs,GS,ATL,68,63,True,5,18064,Chase Center
